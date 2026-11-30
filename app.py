@@ -805,7 +805,7 @@ def _confirm_delete_comment_dialog(
 # ============================================================
 with st.sidebar:
     st.markdown(
-        "<div style='font-size:1.65rem;font-weight:800;letter-spacing:-0.02em;color:#0000FF;margin-bottom:4px;'>"
+        "<div style='font-size:1.65rem;font-weight:800;letter-spacing:-0.02em;color:#0F766E;margin-bottom:4px;'>"
         "NusaInsight</div>",
         unsafe_allow_html=True,
     )
