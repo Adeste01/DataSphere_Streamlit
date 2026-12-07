@@ -76,3 +76,7 @@ Generate a SHA-256 hash for your admin password:
 ```bash
 python -c "import hashlib; print(hashlib.sha256(b'YourStrongPassword').hexdigest())"
 ```
+
+## Contributors
+- [Adeste01](https://github.com/Adeste01)
+- [octavianaayu](https://github.com/octavianaayu) (Octaviana Ayu Harini)
